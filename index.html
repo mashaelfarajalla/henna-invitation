@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة حنّة · سلمى</title>
+<meta name="theme-color" content="#1f4a37">
+<link rel="preload" as="image" href="assets/door-start.jpg">
+<link rel="preload" href="assets/fonts/gulzar-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* ============ FONTS (embedded locally in assets/fonts — no internet needed) ============ */
+/* Gulzar · arabic */
+@font-face {
+  font-family: 'Gulzar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/gulzar-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Gulzar · latin */
+@font-face {
+  font-family: 'Gulzar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/gulzar-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Noto Naskh Arabic · arabic */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/noto-naskh-arabic-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Noto Naskh Arabic · latin */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/noto-naskh-arabic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Noto Naskh Arabic · arabic */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/noto-naskh-arabic-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Noto Naskh Arabic · latin */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/noto-naskh-arabic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Readex Pro · arabic */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Readex Pro · latin */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Readex Pro · arabic */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Readex Pro · latin */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Readex Pro · arabic */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Readex Pro · latin */
+@font-face {
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/readex-pro-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Reem Kufi · arabic */
+@font-face {
+  font-family: 'Reem Kufi';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/reem-kufi-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Reem Kufi · latin */
+@font-face {
+  font-family: 'Reem Kufi';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/reem-kufi-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Reem Kufi · arabic */
+@font-face {
+  font-family: 'Reem Kufi';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/reem-kufi-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* Reem Kufi · latin */
+@font-face {
+  font-family: 'Reem Kufi';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/reem-kufi-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* ============ DESIGN TOKENS ============
+   Fonts:  bride name = Gulzar (Nastaliq calligraphy) · titles = Reem Kufi 700 · text = Noto Naskh Arabic · UI, numbers, labels = Readex Pro
+   Sizes:  xs .85 (labels) · sm .95 (buttons) · body 1.08 (Naskh text) · h3 1.5 · h2 clamp
+   Radius: md 14 (tiles, fields) · lg 20 (cards) · pill (buttons)
+   Icons:  line SVG, 24 viewBox, stroke 2, round caps, currentColor */
+:root{
+  --green:#2f6b4f; --green-dk:#1f4a37; --green-xdk:#14301f;
+  --gold:#c9a45c; --gold-hi:#ecd49a; --gold-dk:#9c7a36;
+  --cream:#f8f1e3; --cream-hi:#fdf9f1; --sand:#efe4cc; --ink:#3d2f1f; --ink-soft:#7d6c55;
+  --henna:#9a4a24; --henna-ink:#7a4a28;
+  --line:rgba(201,164,92,.45);      /* gold hairline on cream */
+  --line-lt:rgba(236,212,154,.35);  /* gold hairline on green */
+  --line-lt-hi:rgba(236,212,154,.55);
+  --ff-bride:"Gulzar",serif; --ff-title:"Reem Kufi",sans-serif; --ff-text:"Noto Naskh Arabic",serif; --ff-ui:"Readex Pro",system-ui,sans-serif;
+  --fs-xs:.85rem; --fs-sm:.95rem; --fs-body:1.08rem; --fs-h3:1.5rem; --fs-h2:clamp(1.6rem,6.5vw,2rem);
+  --r-md:14px; --r-lg:20px; --r-pill:999px;
+  --sh-card:0 16px 40px rgba(120,90,70,.14);
+  --sh-soft:0 10px 24px rgba(120,90,70,.1);
+  --sh-btn:0 10px 22px rgba(0,0,0,.25);
+  --gold-grad:linear-gradient(160deg,var(--gold-hi),var(--gold));
+  --sec-y:64px; --sec-x:22px; --gap-head:20px; --card-w:430px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scrollbar-gutter:stable}
+html,body{background:var(--cream);color:var(--ink);font-family:var(--ff-ui)}
+body.locked{overflow:hidden;height:100svh;position:fixed;inset:0;width:100%;touch-action:none;overscroll-behavior:none}
+img,svg{display:block}
+button{font:inherit;cursor:pointer}
+.ic{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic--bold{stroke-width:2.5}
+
+/* ============ COVER: the door video ============ */
+#cover{position:fixed;inset:0;z-index:50;overflow:hidden;background:transparent;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;outline:none;transition:opacity 1.2s ease}
+#cover.is-fading{opacity:0;pointer-events:none}
+#cover.gone{display:none}
+#cover:focus-visible{box-shadow:inset 0 0 0 3px var(--gold-hi)}
+/* no selection highlight / drag ghost on the door picture when tapping it several times */
+#cover,.hero{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.hero__img{-webkit-user-drag:none;pointer-events:none}
+/* knock shake: slightly zoomed while it moves, so the screen edges never show */
+.door-vid{transform-origin:50% 55%}
+.hero.is-knocked .door-vid{animation:knock .22s ease}
+@keyframes knock{0%,100%{transform:none}25%{transform:translateX(-5px) scale(1.025)}50%{transform:translateX(4px) scale(1.025)}75%{transform:translateX(-2px) scale(1.015)}}
+.hero__still{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.hero.no-video .hero__still{opacity:1}
+.cover__ui{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  padding:max(28px,env(safe-area-inset-top)) 20px max(34px,env(safe-area-inset-bottom));pointer-events:none;
+  background:linear-gradient(180deg,rgba(10,6,2,.55) 0%,transparent 22%,transparent 72%,rgba(10,6,2,.7) 100%);
+  transition:opacity .8s ease}
+#cover.is-open .cover__ui{opacity:0}
+.cover__names{font-family:var(--ff-bride);font-weight:400;line-height:1.9;color:var(--gold-hi);font-size:clamp(1.8rem,8vw,2.4rem);text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.cover__bottom{display:flex;flex-direction:column;align-items:center;gap:14px}
+.cover__hint{font-family:var(--ff-text);color:var(--cream-hi);font-size:clamp(1.05rem,4.4vw,1.25rem);text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.knocks{display:flex;gap:12px}
+.knocks__dot{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--gold-hi);transition:background .2s,transform .2s;box-shadow:0 0 8px rgba(0,0,0,.5)}
+.knocks__dot.is-hit{background:var(--gold-hi);transform:scale(1.25)}
+
+/* ============ PAGE ============ */
+main{position:relative;overflow:hidden}
+section{position:relative;padding:var(--sec-y) var(--sec-x);text-align:center}
+section.sec--tight{padding-top:20px}
+.wrap{max-width:460px;margin:0 auto}
+h2{font-family:var(--ff-title);font-weight:700;color:var(--green);font-size:var(--fs-h2);margin-bottom:6px}
+h3{font-family:var(--ff-title);font-weight:700;color:var(--green);font-size:var(--fs-h3)}
+p{line-height:1.9}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* hero: the door video, full screen; it stops on its last frame */
+.hero{padding:0;height:100svh;min-height:520px;background:#1a1208;overflow:hidden}
+.hero__img{display:block;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;pointer-events:none;
+  background:linear-gradient(0deg,rgba(20,14,4,.88) 0%,rgba(20,14,4,.55) 45%,transparent 100%);transition:opacity 1.6s ease}
+body.locked .hero::after{opacity:0}
+/* wide screens: the door stays a portrait picture in the middle, the rest is a soft blurred backdrop */
+@media (min-aspect-ratio:3/4){
+  .hero{overflow:hidden;background:#120c05}
+  .hero::before{content:"";position:absolute;inset:-60px;pointer-events:none;
+    background:url("assets/door-start.jpg") center/cover no-repeat;filter:blur(30px) brightness(.42) saturate(1.15)}
+  .hero__img{position:relative;width:auto;height:100%;aspect-ratio:9/16;margin:0 auto;
+    box-shadow:0 0 70px 24px rgba(0,0,0,.6)}
+  .hero__still{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%)}
+}
+.hero__names{position:absolute;left:0;right:0;bottom:max(34px,env(safe-area-inset-bottom));z-index:1;
+  display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 20px;text-align:center;
+  transition:opacity 1.4s ease .5s,transform 1.4s ease .5s}
+body.locked .hero__names{opacity:0;transform:translateY(16px)}
+.hn-kick{font-family:var(--ff-text);color:var(--cream);font-size:clamp(1rem,4.4vw,1.2rem);letter-spacing:.08em;
+  text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.hn-couple{font-family:var(--ff-bride);font-weight:400;font-size:clamp(2.4rem,12vw,3.4rem);line-height:1.9;color:var(--gold-hi);
+  text-shadow:0 2px 2px rgba(0,0,0,.35),0 6px 24px rgba(0,0,0,.65)}
+.hn-rule{width:150px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-hi),transparent);margin:2px 0}
+.hn-date{font-weight:500;color:var(--cream);font-size:clamp(.9rem,3.8vw,1.05rem);text-shadow:0 2px 10px rgba(0,0,0,.7)}
+
+/* invitation on the picture: text sits inside the blank arch (sizes follow the card's width) */
+.pcard-sec{padding:0;background:var(--sand)}
+.pcard{position:relative;max-width:460px;margin:0 auto;aspect-ratio:756/1344;container-type:inline-size;
+  background:url("assets/card-bg.jpg") center/cover no-repeat}
+.pcard__text{position:absolute;top:15%;bottom:36%;left:13%;right:19%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2cqw;text-align:center}
+.pcard h2{font-size:8cqw;margin:1cqw 0 0}
+.card__text{font-family:var(--ff-text);font-size:4.2cqw;line-height:1.8;color:var(--ink)}
+.card__names{font-family:var(--ff-bride);font-weight:400;line-height:1.9;font-size:9cqw;color:var(--green);margin:1cqw 0}
+.parents{width:100%;margin-top:3cqw}
+.parents small{display:block;color:var(--ink-soft);font-size:3.2cqw;margin-bottom:4px}
+.parents b{font-family:var(--ff-text);font-size:4cqw;color:var(--ink)}
+
+/* countdown */
+.cd-sec{background:linear-gradient(180deg,var(--cream) 0%,var(--sand) 100%)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:var(--gap-head)}
+.cd div{background:var(--green);color:var(--cream);border-radius:var(--r-md);padding:14px 4px 10px;box-shadow:0 10px 22px rgba(31,74,55,.25);border:1px solid var(--gold)}
+.cd b{display:block;font-size:1.8rem;font-weight:700;color:var(--gold-hi);font-variant-numeric:tabular-nums}
+.cd span{font-size:var(--fs-xs)}
+.cd-done{display:none;font-family:var(--ff-title);font-weight:700;font-size:var(--fs-h3);color:var(--green);margin-top:var(--gap-head)}
+
+/* program: a henna vine drawing itself down the page (SVG stroke animation); at each part of the
+   evening a dried plume grows on the vine and its time + title are written beside it.
+   Every stroke carries --len (its length) and --d (when it starts), set by the script. */
+.henna{position:relative;margin:28px auto 0;max-width:380px}
+.henna svg{display:block;width:100%;height:auto;overflow:visible}
+.henna .ink{fill:none;stroke:var(--henna-ink);stroke-linecap:round;stroke-linejoin:round;
+  --len:3000;stroke-dasharray:var(--len) var(--len);stroke-dashoffset:var(--len)}
+.henna.go .ink{stroke-dashoffset:0;transition:stroke-dashoffset var(--t,.9s) cubic-bezier(.45,.1,.4,1) var(--d,0s)}
+.henna .vine{stroke:#8a5a30;stroke-width:1.6}
+.henna .stalk{stroke:#7e5230;stroke-width:1}
+.henna .shoot{stroke:#9a6a3c;stroke-width:.55}
+.henna .fl-core{fill:#a0663a;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.henna.go .fl-core{transform:scale(1);transition:transform .6s cubic-bezier(.3,1.7,.5,1) var(--d)}
+.henna .fl-wash{fill:rgba(196,140,90,.16);opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4)}
+.henna.go .fl-wash{opacity:1;transform:scale(1);transition:opacity .8s var(--d),transform .9s cubic-bezier(.2,.8,.3,1) var(--d)}
+.henna .seed{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.henna.go .seed{opacity:1;transform:scale(1);transition:opacity .3s var(--d),transform .45s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.henna-ev{position:absolute;width:44%;transform:translateY(-50%);opacity:0;filter:blur(3px)}
+.henna-ev.r{right:0;text-align:left}       /* text on the right, reading toward the vine on its left */
+.henna-ev.l{left:0;text-align:right}
+.henna.go .henna-ev{opacity:1;filter:none;transition:opacity .8s ease var(--d),filter .8s ease var(--d)}
+.henna-ev time{display:block;font-size:var(--fs-xs);font-weight:700;color:var(--henna)}
+.henna-ev p{font-family:var(--ff-title);font-weight:700;font-size:clamp(1.2rem,5.4vw,1.45rem);color:var(--ink);line-height:1.35}
+
+/* venue */
+.venue{background:var(--green-dk);color:var(--cream)}
+.venue h2{color:var(--gold-hi)}
+.venue__map{position:relative;max-width:var(--card-w);margin:var(--gap-head) auto 0;border-radius:var(--r-lg);overflow:hidden;border:1.5px solid var(--line-lt-hi);box-shadow:0 14px 32px rgba(0,0,0,.3);background:#e9e9e9}
+.venue__map iframe{display:block;width:100%;height:240px;border:0;filter:grayscale(1) contrast(.95) brightness(1.04)}
+/* custom pin sits over Google's own red pin (its tip is on the centre of the map) */
+.venue__pin{position:absolute;left:50%;top:50%;width:46px;height:58px;transform:translate(-50%,-95%);pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}
+.venue__chip{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  padding:7px 16px;border-radius:var(--r-pill);background:var(--green-dk);color:var(--cream);font-weight:700;font-size:var(--fs-xs);border:1px solid var(--gold);box-shadow:var(--sh-btn);pointer-events:none}
+.venue__actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:var(--card-w);margin:16px auto 0}
+
+/* buttons: all pills, gold = main action, ghost = second action */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:var(--r-pill);
+  font-weight:700;font-size:var(--fs-sm);text-decoration:none;border:1.5px solid var(--gold);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn--solid{background:var(--gold-grad);color:var(--green-xdk);box-shadow:var(--sh-btn)}
+.btn--ghost{background:transparent;color:var(--green)}
+.venue .btn{padding:13px 10px}
+.venue .btn--ghost{color:var(--gold-hi);border-color:var(--line-lt-hi)}
+.btn-row{margin-top:var(--gap-head)}
+
+/* notice */
+.note{position:relative;max-width:var(--card-w);margin:46px auto 0;padding:36px 20px 20px;border-radius:var(--r-lg);background:var(--cream-hi);border:1.5px solid var(--line);box-shadow:var(--sh-card)}
+.note__bell{position:absolute;top:-26px;left:50%;width:52px;height:52px;margin-left:-26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--gold-grad);color:var(--green-xdk);border:2px solid var(--cream-hi);box-shadow:0 6px 16px rgba(120,90,70,.35);transform-origin:top center;animation:ring 2.2s ease-in-out infinite}
+@keyframes ring{0%,32%,100%{transform:rotate(0)}8%{transform:rotate(13deg)}16%{transform:rotate(-11deg)}24%{transform:rotate(7deg)}}
+.note small{display:block;font-size:var(--fs-xs);font-weight:700;color:var(--ink-soft);margin-bottom:6px}
+.note p{font-family:var(--ff-title);font-weight:700;font-size:clamp(1.15rem,4.4vw,1.45rem);color:var(--ink)}
+
+/* calendar */
+.cal{position:relative;max-width:320px;margin:var(--gap-head) auto 0;border:1.5px solid var(--gold);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-card)}
+.cal img{display:block;width:100%;height:auto}
+.cal__mark{position:absolute;left:61.6%;top:73.4%;width:11%;aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid var(--gold-hi);border-radius:50%;box-shadow:0 0 12px rgba(236,212,154,.45)}
+.cal__time{color:var(--henna);font-weight:700;margin-top:14px}
+
+/* rsvp: a green invitation card with a gold double frame; the form sits inside it */
+.rsvp{background:linear-gradient(180deg,var(--cream),var(--sand))}
+.rsvp__sub{font-family:var(--ff-text);color:var(--ink-soft);font-size:var(--fs-body);margin-bottom:var(--gap-head)}
+.rcard{position:relative;max-width:var(--card-w);margin:0 auto;padding:30px 22px 26px;border-radius:var(--r-lg);text-align:right;
+  background:radial-gradient(120% 80% at 50% 0%,#3a7a5b 0%,var(--green-dk) 55%,var(--green-xdk) 100%);
+  color:var(--cream);border:1.5px solid var(--gold);box-shadow:0 26px 50px rgba(31,74,55,.35)}
+.rcard::before{content:"";position:absolute;inset:7px;border:1px solid var(--line-lt);border-radius:calc(var(--r-lg) - 7px);pointer-events:none}
+.rcard form{position:relative;display:grid;gap:20px}
+.fld{position:relative}
+.fld__lbl{display:block;font-size:var(--fs-xs);font-weight:500;color:var(--gold-hi);margin-bottom:8px}
+.fld__opt{font-size:inherit;opacity:.6}
+.fld input,.fld textarea{width:100%;padding:13px 16px;border-radius:var(--r-md);border:1px solid var(--line-lt);
+  background:rgba(255,248,228,.07);font:inherit;font-size:1rem;color:var(--cream);transition:border-color .2s,background .2s,box-shadow .2s}
+.fld input::placeholder,.fld textarea::placeholder{color:rgba(248,241,227,.45)}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--gold-hi);background:rgba(255,248,228,.12);box-shadow:0 0 0 3px rgba(236,212,154,.15)}
+.fld textarea{min-height:96px;resize:none;line-height:1.7}
+.fld.bad input{border-color:#e8a08a;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(5px)}50%{transform:translateX(-5px)}75%{transform:translateX(3px)}}
+/* attendance: three tiles, one gold when picked */
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.choices label{position:relative}
+.choices input{position:absolute;opacity:0;pointer-events:none}
+.choices span{display:block;text-align:center;padding:12px 4px;border-radius:var(--r-md);
+  border:1px solid var(--line-lt);color:var(--cream);font-size:var(--fs-sm);font-weight:500;cursor:pointer;transition:.25s}
+.choices input:checked+span{background:var(--gold-grad);color:var(--green-xdk);border-color:var(--gold-hi);
+  box-shadow:var(--sh-btn);transform:translateY(-2px)}
+.choices input:focus-visible+span{outline:2px solid var(--gold-hi);outline-offset:2px}
+/* guests counter: hidden when the guest declines */
+.counter{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 16px;border-radius:var(--r-md);
+  border:1px solid var(--line-lt);overflow:hidden;transition:opacity .3s,max-height .35s,padding .35s,margin .35s;max-height:80px}
+.counter.off{opacity:0;max-height:0;padding-top:0;padding-bottom:0;margin-top:-20px;border-width:0}
+.counter .fld__lbl{margin:0}
+.counter__ctl{display:flex;align-items:center;gap:12px}
+.counter button{width:36px;height:36px;border-radius:50%;border:1px solid var(--gold-hi);background:transparent;color:var(--gold-hi);display:grid;place-items:center;transition:.2s}
+.counter button:active{background:var(--gold-hi);color:var(--green-xdk)}
+.counter output{min-width:22px;text-align:center;font-weight:700;font-size:1.25rem;color:var(--cream);font-variant-numeric:tabular-nums}
+.rsend{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px;border-radius:var(--r-pill);border:0;
+  background:linear-gradient(160deg,var(--gold-hi),var(--gold) 60%,var(--gold-dk));color:var(--green-xdk);font-weight:700;font-size:var(--fs-body);
+  box-shadow:var(--sh-btn),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .15s,opacity .2s}
+.rsend:active{transform:scale(.98)}
+.rsend:disabled{opacity:.7;cursor:wait}
+.rsend .spin{display:none;width:18px;height:18px;border-radius:50%;border:2px solid rgba(20,48,31,.3);border-top-color:var(--green-xdk);animation:spin .8s linear infinite}
+.rsend.busy .spin{display:block}
+.rsvp__err{display:none;text-align:center;color:#f3b9a6;font-size:var(--fs-xs)}
+/* thank-you state replaces the form inside the same card */
+.rsvp__ok{display:none;text-align:center;padding:18px 0 6px}
+.rsvp__ok .ok-ic{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;
+  background:var(--gold-grad);color:var(--green-xdk);box-shadow:var(--sh-btn);animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.rsvp__ok b{display:block;font-family:var(--ff-title);font-weight:700;font-size:var(--fs-h3);color:var(--gold-hi)}
+.rsvp__ok p{font-family:var(--ff-text);font-size:var(--fs-body);color:var(--cream);opacity:.85}
+.rcard.done form{display:none}
+.rcard.done .rsvp__ok{display:block}
+
+/* wishes: one row of little notes that scrolls sideways and runs to the screen edges */
+.wishes-h{margin:44px 0 0}
+.wishes{display:flex;gap:12px;margin:var(--gap-head) calc(-1 * var(--sec-x)) 0;padding:6px var(--sec-x) 26px;text-align:right;
+  overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--sec-x);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.wishes::-webkit-scrollbar{display:none}
+.wishes__empty{flex:1;text-align:center;color:var(--ink-soft);font-family:var(--ff-text);font-size:var(--fs-body)}
+.wish{flex:0 0 78%;max-width:340px;scroll-snap-align:start;
+  position:relative;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:var(--cream-hi);
+  border-radius:var(--r-lg);padding:16px 16px 14px 40px;border:1.5px solid var(--line);box-shadow:var(--sh-soft)}
+.wish::after{content:"”";position:absolute;left:14px;top:2px;font-family:var(--ff-text);font-size:3.2rem;line-height:1;color:var(--line)}
+.wish__av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--ff-title);font-weight:700;font-size:1.15rem;
+  background:linear-gradient(160deg,var(--green),var(--green-dk));color:var(--gold-hi);border:1.5px solid var(--gold)}
+.wish b{display:block;color:var(--green);font-size:1rem}
+.wish p{font-family:var(--ff-text);font-size:var(--fs-body);line-height:1.75;color:var(--ink);margin-top:2px}
+
+footer{background:transparent;color:var(--green-dk);text-align:center;padding:24px 20px;font-family:var(--ff-bride);font-weight:400;line-height:2;font-size:var(--fs-h3)}
+footer small{display:block;font-family:var(--ff-ui);font-weight:400;font-size:var(--fs-xs);color:var(--ink-soft);margin-top:2px;line-height:1.5}
+footer{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:130px}
+footer .footer__art{position:absolute;bottom:-22px;left:-34px;width:min(50%,210px);height:auto;margin:0;mix-blend-mode:multiply;pointer-events:none}
+footer .footer__txt{padding-inline:min(34%,150px)}
+
+/* bottom bar: call · music · (rings → invitation card) · venue · RSVP */
+html{scroll-behavior:smooth}
+footer{padding-bottom:calc(24px + 84px + env(safe-area-inset-bottom))}
+.dock{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));z-index:40;width:min(calc(100% - 24px),400px);height:64px;
+  display:grid;grid-template-columns:1fr 1fr 80px 1fr 1fr;align-items:center;padding:0 6px;border-radius:var(--r-pill);
+  background:rgba(253,249,241,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border:1.5px solid var(--line);box-shadow:0 12px 30px rgba(120,90,70,.22);
+  transform:translateX(-50%);transition:transform .8s cubic-bezier(.2,.8,.3,1),opacity .6s}
+body.locked .dock{transform:translate(-50%,160%);opacity:0}
+.dock__it{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0;background:none;border:0;
+  color:var(--ink-soft);font-family:var(--ff-ui);font-size:.78rem;font-weight:500;text-decoration:none;
+  -webkit-tap-highlight-color:transparent;transition:color .2s,transform .15s}
+.dock__it:active{transform:scale(.92)}
+.dock__it.on{color:var(--henna)}
+.dock__it.on svg{animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:none}50%{transform:translateY(-2px) rotate(-8deg)}}
+.dock__mid{justify-self:center;width:68px;height:68px;margin-top:-30px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,var(--gold-hi),var(--gold) 60%,var(--gold-dk));color:var(--cream-hi);
+  border:4px solid var(--cream-hi);box-shadow:0 8px 20px rgba(156,122,54,.45);-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.dock__mid:active{transform:scale(.93)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}
+  .henna.go *{transition:none!important}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- ============ COVER ============ -->
+<div id="cover" role="button" tabindex="0" aria-label="اطرق الباب ثلاث مرات لفتح الدعوة">
+  <div class="cover__ui">
+    <div class="cover__names">سلمى</div>
+    <div class="cover__bottom">
+      <p class="cover__hint">دُقّوا على الباب ثلاث دقّاتٍ ليُفتح</p>
+      <div class="knocks" aria-hidden="true"><i class="knocks__dot"></i><i class="knocks__dot"></i><i class="knocks__dot"></i></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============ PAGE ============ -->
+<main id="invite">
+
+  <section class="hero">
+    <video class="hero__img door-vid" id="doorVid" src="assets/door-clean.mp4?v=8" poster="assets/door-start.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
+    <img class="hero__img hero__still" src="assets/door-end.jpg" alt="">
+    <div class="hero__names">
+      <span class="hn-kick">دعوة حنّة</span>
+      <h1 class="hn-couple">سلمى</h1>
+      <span class="hn-rule"></span>
+      <span class="hn-date">الجمعة ١٨ كانون الأول ٢٠٢٦</span>
+    </div>
+  </section>
+
+  <section class="cd-sec">
+    <div class="wrap">
+      <h2 class="reveal">باقٍ على فرحنا</h2>
+      <div class="cd reveal" id="cd">
+        <div><b data-k="d">٠٠</b><span>يوم</span></div>
+        <div><b data-k="h">٠٠</b><span>ساعة</span></div>
+        <div><b data-k="m">٠٠</b><span>دقيقة</span></div>
+        <div><b data-k="s">٠٠</b><span>ثانية</span></div>
+      </div>
+      <p class="cd-done" id="cdDone">حلّ يوم الفرح — نراكم الليلة</p>
+    </div>
+  </section>
+
+  <section class="pcard-sec" id="card">
+    <div class="pcard">
+      <div class="pcard__text reveal">
+        <h2>بطاقة دعوة</h2>
+        <p class="card__text">بقلوبٍ ملؤها الفرح والسرور، نتشرّف بدعوتكم لحضور ليلة حنّة</p>
+        <div class="card__names">سلمى</div>
+        <p class="card__text">وحضوركم يُتمّ فرحتنا</p>
+        <div class="parents">
+          <div><small>والدا العروس</small><b>السيد عبدالله علي وحرمه</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="reveal">برنامج الحفل</h2>
+      <div class="henna" id="henna" aria-label="برنامج الحفل"></div>
+    </div>
+  </section>
+
+  <section class="venue" id="venue">
+    <div class="wrap">
+      <h2 class="reveal">مكان الحفل</h2>
+      <div class="venue__map reveal">
+        <iframe title="موقع قاعة الرياض على الخريطة" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://maps.google.com/maps?q=%D9%82%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%20%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF&hl=ar&z=15&output=embed"></iframe>
+        <svg class="venue__pin" viewBox="0 0 48 60" aria-hidden="true">
+          <ellipse cx="24" cy="57" rx="10" ry="3" fill="rgba(0,0,0,.25)"/>
+          <path d="M24 2C12.4 2 3 11.2 3 22.6 3 37.5 24 56 24 56s21-18.5 21-33.4C45 11.2 35.6 2 24 2z" fill="#1f4a37" stroke="#ecd49a" stroke-width="2"/>
+          <circle cx="24" cy="22" r="12" fill="#fdf9f1"/>
+          <path d="M24 29.5s-7-4.3-7-9a3.8 3.8 0 0 1 7-2 3.8 3.8 0 0 1 7 2c0 4.7-7 9-7 9z" fill="#c9a45c"/>
+        </svg>
+        <span class="venue__chip">
+          <svg class="ic" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          قاعة الرياض — المنصور
+        </span>
+      </div>
+      <div class="venue__actions reveal">
+        <a class="btn btn--ghost" id="mapLink" href="#" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+          افتح في خرائط جوجل
+        </a>
+        <a class="btn btn--solid" id="calLink2" href="#" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="15" r="1.5" fill="currentColor"/></svg>
+          أضف إلى التقويم
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="reveal">تنويهات</h2>
+      <div class="note reveal">
+        <div class="note__bell" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="24" height="24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+        <small>تنويهٌ مهم</small>
+        <p>يُرجى عدم اصطحاب الأطفال</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec--tight">
+    <div class="wrap">
+      <h2 class="reveal">احفظوا الموعد</h2>
+      <div class="cal reveal">
+        <img src="assets/calendar.jpg" alt="تقويم كانون الأول ٢٠٢٦ — الجمعة ١٨ الساعة ٧:٠٠ مساءً" width="758" height="856" loading="lazy">
+        <span class="cal__mark" aria-hidden="true"></span>
+      </div>
+      <div class="cal__time reveal">الجمعة ١٨ كانون الأول · ٧:٠٠ مساءً</div>
+      <div class="btn-row reveal"><a class="btn btn--ghost" id="calLink" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="15" r="1.5" fill="currentColor"/></svg>أضف إلى التقويم</a></div>
+    </div>
+  </section>
+
+  <section class="rsvp" id="rsvpSec">
+    <div class="wrap">
+      <h2 class="reveal">تأكيد الحضور</h2>
+      <p class="rsvp__sub reveal">يسعدنا تأكيد حضوركم قبل الموعد</p>
+      <div class="rcard reveal" id="rcard">
+        <form id="rsvp" novalidate>
+          <div class="fld" id="fName"><label class="fld__lbl" for="rName">الاسم الكريم</label>
+            <input type="text" id="rName" name="name" placeholder="اكتب اسمك" autocomplete="name" maxlength="60"></div>
+          <div class="fld"><span class="fld__lbl">هل ستشاركوننا الفرحة؟</span>
+            <div class="choices" role="radiogroup" aria-label="الحضور">
+              <label><input type="radio" name="att" value="سأحضر" checked><span>سأحضر</span></label>
+              <label><input type="radio" name="att" value="ربما"><span>ربما</span></label>
+              <label><input type="radio" name="att" value="أعتذر"><span>أعتذر</span></label>
+            </div>
+          </div>
+          <div class="counter" id="counter"><span class="fld__lbl">عدد المرافقين</span>
+            <div class="counter__ctl"><button type="button" data-step="1" aria-label="أكثر"><svg class="ic" viewBox="0 0 24 24" width="16" height="16"><path d="M12 5v14M5 12h14"/></svg></button><output id="cnt">٠</output><button type="button" data-step="-1" aria-label="أقل"><svg class="ic" viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14"/></svg></button></div>
+          </div>
+          <div class="fld"><label class="fld__lbl" for="rMsg">رسالة للعروس <small class="fld__opt">(اختياري)</small></label>
+            <textarea id="rMsg" name="message" placeholder="اكتب أمنيتك لسلمى…" maxlength="300"></textarea></div>
+          <button class="rsend" type="submit"><span class="spin"></span><span class="rsend__t">إرسال الرد</span></button>
+          <p class="rsvp__err" id="rsvpErr">تعذّر الإرسال، تأكد من الاتصال وحاول مرة ثانية</p>
+        </form>
+        <div class="rsvp__ok" id="rsvpOk"><div class="ok-ic"><svg class="ic ic--bold" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div><b>شكرًا لكم</b><p id="rsvpOkMsg">وصلنا ردّكم، وننتظركم بكل حب</p></div>
+      </div>
+
+      <h3 class="wishes-h reveal">أمنيات الأحبّة</h3>
+      <div class="wishes" id="wishes"></div>
+    </div>
+  </section>
+
+  <footer><img class="footer__art" src="assets/footer-baskets.png" alt="" loading="lazy" decoding="async"><div class="footer__txt">سلمى<small>بانتظاركم لتكتمل فرحتنا</small></div></footer>
+</main>
+
+<nav class="dock" aria-label="القائمة">
+  <a class="dock__it" id="callLink" href="#">
+    <svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    اتصل
+  </a>
+  <button class="dock__it" id="music" type="button" aria-label="تشغيل/إيقاف الموسيقى" aria-pressed="false">
+    <svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    موسيقى
+  </button>
+  <a class="dock__mid" href="#card" aria-label="بطاقة الدعوة">
+    <svg class="ic" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M7 5.5 9 3.5l2 2-2 1.5z"/></svg>
+  </a>
+  <a class="dock__it" href="#venue">
+    <svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    الموقع
+  </a>
+  <a class="dock__it" href="#rsvpSec">
+    <svg class="ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+    الحضور
+  </a>
+</nav>
+<!-- ضع ملف الأغنية بجانب الصفحة باسم song.mp3 -->
+<audio id="song" src="song.mp3" preload="none" loop></audio>
+
+<script>
+// ---------- الإعدادات ----------
+var EVENT = {
+  start: '2026-12-18T19:00:00+03:00',
+  end:   '2026-12-18T23:00:00+03:00',
+  title: 'دعوة حنّة سلمى',
+  location: 'قاعة الرياض — بغداد — المنصور',
+  phone: '+9647700000000', // رقم الاتصال — غيّره للرقم الصحيح
+  map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('بغداد المنصور قاعة الرياض')
+};
+// رابط Google Apps Script (ينتهي بـ /exec) — طريقة الحصول عليه في ملف google-sheet.gs
+var SHEET_URL = 'https://script.google.com/macros/s/AKfycbwHhhcjNIrsj1N86KDZoPeV36f-q6_DCj2q8zPzR15iR8C_vbnT6W3dnG2ciGrf4nfM/exec';
+
+(function(){
+  var $ = function(id){return document.getElementById(id);};
+  var cover=$('cover'), door=cover, vid=$('doorVid'), hero=document.querySelector('.hero');
+  // صورة الواجهة (door-end.jpg) هي آخر لقطة من الفيديو نفسه، فالانتقال إلى الدعوة بلا أي قفزة
+
+  // ---- sound (synthesised, no files needed) ----
+  var ac;
+  function ctx(){ if(!ac){ try{ ac=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } return ac; }
+  function knockSound(n){
+    var a=ctx(); if(!a) return; var t=a.currentTime;
+    var len=a.sampleRate*0.12, buf=a.createBuffer(1,len,a.sampleRate), d=buf.getChannelData(0);
+    for(var i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,6);
+    var src=a.createBufferSource(); src.buffer=buf;
+    var f=a.createBiquadFilter(); f.type='lowpass'; f.frequency.value=650+n*40;
+    var o=a.createOscillator(); o.frequency.setValueAtTime(150,t); o.frequency.exponentialRampToValueAtTime(70,t+0.12);
+    var g=a.createGain(), go=a.createGain();
+    g.gain.setValueAtTime(1.2,t); go.gain.setValueAtTime(0.6,t); go.gain.exponentialRampToValueAtTime(0.001,t+0.15);
+    src.connect(f).connect(g).connect(a.destination); o.connect(go).connect(a.destination);
+    src.start(t); o.start(t); o.stop(t+0.16);
+  }
+  function creak(){
+    var a=ctx(); if(!a) return; var t=a.currentTime;
+    var o=a.createOscillator(); o.type='sawtooth';
+    o.frequency.setValueAtTime(90,t); o.frequency.linearRampToValueAtTime(140,t+1.2); o.frequency.linearRampToValueAtTime(80,t+2.4);
+    var f=a.createBiquadFilter(); f.type='bandpass'; f.frequency.value=900; f.Q.value=6;
+    var g=a.createGain(); g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(0.12,t+0.3); g.gain.exponentialRampToValueAtTime(0.0001,t+2.5);
+    o.connect(f).connect(g).connect(a.destination); o.start(t); o.stop(t+2.6);
+  }
+
+  // ---- knock x3 → open ----
+  var knocks=0, opened=false, dots=document.querySelectorAll('.knocks__dot');
+  function onKnock(){
+    if(opened) return;
+    knocks++;
+    if(window.getSelection) getSelection().removeAllRanges();
+    hero.classList.remove('is-knocked'); void hero.offsetWidth; hero.classList.add('is-knocked');
+    knockSound(knocks);
+    if(navigator.vibrate) navigator.vibrate(30);
+    if(dots[knocks-1]) dots[knocks-1].classList.add('is-hit');
+    if(knocks>=3){ opened=true; setTimeout(open, 350); }
+  }
+  var finished=false;
+  function finish(){
+    if(finished) return; finished=true;
+    document.body.classList.remove('locked');
+    cover.classList.add('is-fading');
+    setTimeout(function(){ cover.classList.add('gone'); }, 1300);
+  }
+  function open(){
+    cover.classList.add('is-open');
+    creak();
+    startMusic();
+    vid.addEventListener('ended', finish);
+    var pr=vid.play();
+    if(pr && pr.catch) pr.catch(function(){ hero.classList.add('no-video'); finish(); });
+    vid.addEventListener('error', function(){ hero.classList.add('no-video'); finish(); });
+    setTimeout(finish, 14000); // احتياط إذا تعطل الفيديو
+  }
+  door.addEventListener('click', onKnock);
+  // iOS ignores overflow:hidden on body: block finger/wheel scrolling while the door is closed
+  ['touchmove','wheel'].forEach(function(ev){ document.addEventListener(ev, function(e){ if(document.body.classList.contains('locked')) e.preventDefault(); }, {passive:false}); });
+  door.addEventListener('mousedown', function(e){ e.preventDefault(); }); // stops double/triple-click selection
+  door.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); onKnock(); } });
+
+  // ---- music ----
+  var song=$('song'), mb=$('music');
+  function setPlaying(on){ mb.classList.toggle('on', on); mb.setAttribute('aria-pressed', on); }
+  function startMusic(){
+    var p=song.play(); if(p && p.then) p.then(function(){ setPlaying(true); }).catch(function(){ setPlaying(false); });
+  }
+  mb.addEventListener('click', function(){
+    if(song.paused) startMusic(); else { song.pause(); setPlaying(false); }
+  });
+  $('callLink').href='tel:'+EVENT.phone;
+
+  // ---- reveal on scroll ----
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // ---- countdown (Arabic-Indic digits) ----
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){ n=(n<10?'0':'')+n; return n.replace(/\d/g,function(d){return AR[d];}); }
+  var target=new Date(EVENT.start).getTime(), els={};
+  document.querySelectorAll('#cd b').forEach(function(b){ els[b.dataset.k]=b; });
+  function tick(){
+    var t=Math.floor((target-Date.now())/1000);
+    if(t<=0){ $('cd').style.display='none'; $('cdDone').style.display='block'; return; }
+    els.d.textContent=ar(Math.floor(t/86400)); els.h.textContent=ar(Math.floor(t%86400/3600));
+    els.m.textContent=ar(Math.floor(t%3600/60)); els.s.textContent=ar(t%60);
+  }
+  tick(); setInterval(tick,1000);
+
+  // ---- links ----
+  $('mapLink').href=EVENT.map;
+  function gcal(d){ return new Date(d).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''); }
+  $('calLink').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EVENT.title)+
+    '&dates='+gcal(EVENT.start)+'/'+gcal(EVENT.end)+'&location='+encodeURIComponent(EVENT.location);
+  $('calLink2').href=$('calLink').href;
+
+  // ---- RSVP → Google Sheet (see google-sheet.gs) ----
+  var cnt=0, form=$('rsvp');
+  document.querySelectorAll('.counter button').forEach(function(b){
+    b.addEventListener('click', function(){ cnt=Math.max(0,Math.min(10,cnt+ +b.dataset.step)); $('cnt').textContent=String(cnt).replace(/\d/g,function(d){return AR[d];}); });
+  });
+  form.querySelectorAll('input[name=att]').forEach(function(r){
+    r.addEventListener('change', function(){ $('counter').classList.toggle('off', r.value==='أعتذر' && r.checked); });
+  });
+  $('rName').addEventListener('input', function(){ $('fName').classList.remove('bad'); });
+
+  function addWish(name, msg, top){
+    var w=document.createElement('div'); w.className='wish in';
+    var av=document.createElement('div'); av.className='wish__av'; av.textContent=(name||'؟').trim().charAt(0);
+    var t=document.createElement('div');
+    var b=document.createElement('b'); b.textContent=name; var p=document.createElement('p'); p.textContent=msg;
+    t.appendChild(b); t.appendChild(p); w.appendChild(av); w.appendChild(t);
+    top ? $('wishes').prepend(w) : $('wishes').appendChild(w);
+  }
+  // load wishes from the sheet (newest first); demo wishes until the sheet is connected
+  if(SHEET_URL){
+    fetch(SHEET_URL).then(function(r){ return r.json(); }).then(function(rows){
+      $('wishes').textContent='';
+      rows.forEach(function(r){ addWish(r.name, r.message); });
+      if(!rows.length) $('wishes').innerHTML='<p class="wishes__empty">كونوا أول من يكتب أمنية</p>';
+    }).catch(function(){});
+  } else {
+    [['أم علي','ألف مبروك، الله يتمّم على خير ويسعدكم'],['نور','مبروك يا سلمى، ليلة العمر إن شاء الله 🌿'],['أم أحمد','الله يتمّم فرحتك يا سلمى ويسعدك']]
+      .forEach(function(w){ addWish(w[0], w[1]); });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name=$('rName').value.trim(), msg=$('rMsg').value.trim();
+    if(!name){ var f=$('fName'); f.classList.remove('bad'); void f.offsetWidth; f.classList.add('bad'); $('rName').focus(); return; }
+    var att=form.querySelector('input[name=att]:checked').value;
+    var btn=form.querySelector('.rsend');
+    btn.disabled=true; btn.classList.add('busy'); $('rsvpErr').style.display='none';
+    var data=new URLSearchParams({name:name, attendance:att, guests:att==='أعتذر'?0:cnt, message:msg});
+    // Apps Script doesn't send CORS headers on POST, so send "no-cors": the row is saved, the reply is opaque
+    var send = SHEET_URL ? fetch(SHEET_URL,{method:'POST', mode:'no-cors', body:data}) : Promise.resolve();
+    send.then(function(){
+      if(msg){ var em=$('wishes').querySelector('.wishes__empty'); if(em) em.remove(); addWish(name, msg, true); }
+      $('rsvpOkMsg').textContent = att==='أعتذر' ? 'وصلنا اعتذاركم، ونشكر لطفكم' : 'وصلنا ردّكم، وننتظركم بكل حب';
+      $('rcard').classList.add('done');
+    }).catch(function(){
+      $('rsvpErr').style.display='block';
+    }).then(function(){ btn.disabled=false; btn.classList.remove('busy'); });
+  });
+})();
+/* ---- program: a henna vine that draws itself ----
+   the vine winds down the card from node to node (left, right, left…); between nodes it throws henna
+   curls, leaves and dots, and at each node a flower opens with that part's time + title beside it.
+   Each stroke gets its length (--len) and its start time (--d) so they draw one after another. */
+const henna = document.getElementById("henna"), prog = [
+  { time: "٧:٠٠ مساءً",  title: "استقبال الضيوف" },
+  { time: "٨:٠٠ مساءً",  title: "دخول العروس" },
+  { time: "٩:٠٠ مساءً",  title: "نقش الحنّة" },
+  { time: "١٠:٠٠ مساءً", title: "العشاء" }
+], n = prog.length;
+{
+  const W = 300, STEP = 118, TOP = 58, INK = [];
+  const nodes = prog.map((_, i) => ({ x: i % 2 ? 190 : 110, y: TOP + i * STEP }));
+  const H = nodes[n - 1].y + 78;
+  const pt = (x, y) => `${x.toFixed(1)} ${y.toFixed(1)}`;
+  const tear = (bx, by, ang, len, w) => {            // a henna teardrop leaf/petal from (bx,by)
+    const c = Math.cos(ang), s = Math.sin(ang), tx = bx + c * len, ty = by + s * len;
+    const mx = bx + c * len * .45, my = by + s * len * .45, ox = -s * w, oy = c * w;
+    return `M${pt(bx, by)}Q${pt(mx + ox, my + oy)} ${pt(tx, ty)}Q${pt(mx - ox, my - oy)} ${pt(bx, by)}`;
+  };
+  const spiral = (bx, by, dir, R) => {               // a curl that winds in on itself
+    const cx = bx + dir * R, cy = by - R * .15, a0 = Math.atan2(by - cy, bx - cx);
+    let d = `M${pt(bx, by)}`;
+    for (let k = 1; k <= 36; k++) {
+      const t = k / 36, a = a0 - dir * t * Math.PI * 2.3, r = R * (1 - .78 * t);
+      d += `L${pt(cx + Math.cos(a) * r, cy + Math.sin(a) * r)}`;
+    }
+    return d;
+  };
+  let svg = "", t = .1;
+  // dried seed tones: deep near the stalk, pale and golden toward the plume's edges
+  const DEEP = ["#7e5230", "#8f5f33", "#9a6a3c"], MID = ["#a8773f", "#b8864f", "#ad7b45"], PALE = ["#c99a62", "#d6ab72", "#e2bf8a"];
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  const seed = (x, y, r, tone, at) => {             // one dried seed: a tiny round bead
+    svg += `<circle class="seed" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${tone}" style="--d:${at.toFixed(2)}s"/>`;
+  };
+  /* a dried plume like the photo (astilbe-like): a fine, slightly bent stalk; short side shoots that curve
+     up toward the tip, shortest at the base, longest a third of the way up, then tapering to a point
+     (a spear-shaped outline); each shoot carries a little cluster of round seeds — darker ones close to
+     the stalk, paler ones at the edges — and the very tip is a narrow head of seeds */
+  const sprig = (bx, by, ang, L, at) => {
+    const bend = (Math.random() - .5) * .3, ex = bx + Math.cos(ang) * L, ey = by + Math.sin(ang) * L;
+    const mx = bx + Math.cos(ang) * L * .5 - Math.sin(ang) * L * bend, my = by + Math.sin(ang) * L * .5 + Math.cos(ang) * L * bend;
+    const P = u => [(1 - u) ** 2 * bx + 2 * (1 - u) * u * mx + u * u * ex, (1 - u) ** 2 * by + 2 * (1 - u) * u * my + u * u * ey];
+    const dir = u => { const [x0, y0] = P(Math.max(0, u - .02)), [x1, y1] = P(Math.min(1, u + .02)); return Math.atan2(y1 - y0, x1 - x0); };
+    ink(`M${pt(bx, by)}Q${pt(mx, my)} ${pt(ex, ey)}`, "stalk", at, .7);
+    const rs = Math.max(.75, L / 60);                 // seed size follows the plume's size
+    const step = Math.max(.045, 5.5 / L);
+    let side = Math.random() < .5 ? 1 : -1;
+    for (let u = .26; u < .94; u += step * (.85 + Math.random() * .3)) {
+      const [px, py] = P(u), da = dir(u);
+      const shape = Math.sin(Math.PI * Math.pow((u - .2) / .8, .7));          // spear-shaped outline
+      const bl = L * .24 * shape + 2, ba = da + side * (.5 + Math.random() * .2);
+      // the shoot bows toward the tip: control point pulled back along the stalk direction
+      const sx2 = px + Math.cos(ba) * bl, sy2 = py + Math.sin(ba) * bl;
+      const cx = px + Math.cos(ba) * bl * .5 + Math.cos(da) * bl * .25, cy = py + Math.sin(ba) * bl * .5 + Math.sin(da) * bl * .25;
+      const when = at + u * .55;
+      ink(`M${pt(px, py)}Q${pt(cx, cy)} ${pt(sx2, sy2)}`, "shoot", when, .3);
+      const k = Math.max(2, Math.round(bl / (2.1 * rs)));
+      for (let j = 1; j <= k; j++) {
+        const f = j / k, q = 1 - f;
+        const qx = q * q * px + 2 * q * f * cx + f * f * sx2, qy = q * q * py + 2 * q * f * cy + f * f * sy2;
+        const spread = 1.6 * rs * (1 - f * .4);
+        [-1, 1].forEach(o => {                          // a pair of seeds either side of the shoot, slightly jittered
+          if (o === 1 && Math.random() < .25) return;
+          const nx = -Math.sin(ba) * spread * o + (Math.random() - .5) * rs, ny = Math.cos(ba) * spread * o + (Math.random() - .5) * rs;
+          seed(qx + nx, qy + ny, rs * (1.05 + Math.random() * .5) * (1 - f * .25), pick(f < .35 ? DEEP : f < .75 ? MID : PALE), when + .12 + f * .22);
+        });
+      }
+      side = -side;
+    }
+    // the tip: a narrow head of seeds along the last part of the stalk
+    for (let u = .82; u <= 1.001; u += .035) {
+      const [px, py] = P(u), da = dir(u), w = (1 - u) * 6 * rs + rs * .4;
+      [-1, 1].forEach(o => seed(px - Math.sin(da) * w * o * .5, py + Math.cos(da) * w * o * .5, rs * (1.1 - (u - .82) * 1.5), pick(u > .93 ? PALE : MID), at + .5 + u * .2));
+    }
+  };
+  const ink = (d, cls, at, dur) => { svg += `<path class="ink ${cls}" d="${d}" style="--d:${at.toFixed(2)}s;--t:${dur}s"/>`; };
+
+  // the top: the stem's own tip, a small dried plume the line grows down from
+  sprig(150, 9, -Math.PI / 2 - .12, 30, t);
+  sprig(150, 9, -Math.PI / 2 + .55, 20, t + .2);
+  let prev = { x: 150, y: 9 };
+  let html = "", stems = "";
+  nodes.forEach((nd, i) => {
+    const dy = nd.y - prev.y, segT = .75;
+    ink(`M${pt(prev.x, prev.y)}C${pt(prev.x, prev.y + dy * .55)} ${pt(nd.x, nd.y - dy * .55)} ${pt(nd.x, nd.y)}`, "vine", t, segT);
+    // along the stem: small dried shoots grow out of it as it passes (one outward, a smaller one inward),
+    // so the line reads as the plant's own stalk
+    if (i > 0) {
+      const mx = (prev.x + nd.x) / 2, my = (prev.y + nd.y) / 2, side = nd.x > prev.x ? -1 : 1;
+      sprig(mx, my, -Math.PI / 2 + side * .85, 42, t + segT * .45);
+    }
+    t += segT;
+    // at each part of the evening a dried stem is drawn out of the vine, leaning away from the text
+    svg += `<circle class="fl-wash" cx="${nd.x}" cy="${nd.y}" r="15" style="--d:${t.toFixed(2)}s"/>`;
+    const lean = nd.x < 150 ? -1 : 1;
+    sprig(nd.x, nd.y, -Math.PI / 2 + lean * .45, 72, t);                // main plume
+    sprig(nd.x, nd.y, -Math.PI / 2 + lean * .95, 50, t + .25);          // a shorter one, leaning further out
+    svg += `<circle class="fl-core" cx="${nd.x}" cy="${nd.y}" r="3" style="--d:${(t + .1).toFixed(2)}s"/>`;
+    html += `<div class="henna-ev ${nd.x < 150 ? "r" : "l"}" style="top:${((nd.y + 12) / (H + 12) * 100).toFixed(2)}%;--d:${(t + .3).toFixed(2)}s">` +
+            `<time>${prog[i].time}</time><p>${prog[i].title}</p></div>`;
+    t += .55;
+    prev = { x: nd.x, y: nd.y + 4 };
+  });
+  // the end: the stalk runs on a little and finishes in one last small dried shoot
+  const last = nodes[n - 1], ex = 150, ey = H - 30;
+  ink(`M${pt(last.x, last.y + 4)}C${pt(last.x, ey - 20)} ${pt(ex, ey - 24)} ${pt(ex, ey)}`, "vine", t, .5);
+  sprig(ex, ey, -Math.PI / 2 + (last.x < 150 ? .75 : -.75), 26, t + .45);
+
+  henna.innerHTML = `<svg viewBox="0 -12 ${W} ${H + 12}" aria-hidden="true">${svg}</svg>${html}`;
+  const start = () => {
+    henna.querySelectorAll(".ink").forEach(p => p.style.setProperty("--len", (p.getTotalLength() + 1).toFixed(1)));
+    henna.getBoundingClientRect();                     // lay the undrawn strokes down before they start drawing
+    requestAnimationFrame(() => henna.classList.add("go"));
+  };
+  let started = false;
+  const once = () => { if (started) return; started = true; io2.disconnect(); removeEventListener("scroll", check); start(); };
+  const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) once(); }), { rootMargin: "0px 0px -20% 0px" });
+  io2.observe(henna);
+  // fallback for browsers that are slow to report the intersection
+  const check = () => { const r = henna.getBoundingClientRect(); if (r.height && r.top < innerHeight * .8 && r.bottom > 0) once(); };
+  addEventListener("scroll", check, { passive: true });
+}
+
+</script>
+</body>
+</html>
