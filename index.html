@@ -602,8 +602,8 @@ body.locked .dock{transform:translate(-50%,160%);opacity:0}
     الحضور
   </a>
 </nav>
-<!-- ضع ملف الأغنية بجانب الصفحة باسم song.mp3 -->
-<audio id="song" src="song.mp3" preload="none" loop></audio>
+<!-- موسيقى الحنة (لتغييرها: استبدل الملف أو عدّل المسار) -->
+<audio id="song" src="assets/henna-song.wav" preload="auto" loop></audio>
 
 <script>
 // ---------- الإعدادات ----------
@@ -684,6 +684,7 @@ var SHEET_URL = 'https://script.google.com/macros/s/AKfycbwHhhcjNIrsj1N86KDZoPeV
 
   // ---- music ----
   var song=$('song'), mb=$('music');
+  song.volume=0.6;
   function setPlaying(on){ mb.classList.toggle('on', on); mb.setAttribute('aria-pressed', on); }
   function startMusic(){
     var p=song.play(); if(p && p.then) p.then(function(){ setPlaying(true); }).catch(function(){ setPlaying(false); });
