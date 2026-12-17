@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>دعوة حنّة · سلمى</title>
 <meta name="theme-color" content="#1f4a37">
-<link rel="preload" as="image" href="assets/door-start.jpg">
+<link rel="preload" as="image" href="assets/door-start.jpg?v=9">
 <link rel="preload" href="assets/fonts/gulzar-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* ============ FONTS (embedded locally in assets/fonts — no internet needed) ============ */
@@ -233,7 +233,7 @@ body.locked .hero::after{opacity:0}
 @media (min-aspect-ratio:3/4){
   .hero{overflow:hidden;background:#120c05}
   .hero::before{content:"";position:absolute;inset:-60px;pointer-events:none;
-    background:url("assets/door-start.jpg") center/cover no-repeat;filter:blur(30px) brightness(.42) saturate(1.15)}
+    background:url("assets/door-start.jpg?v=9") center/cover no-repeat;filter:blur(30px) brightness(.42) saturate(1.15)}
   .hero__img{position:relative;width:auto;height:100%;aspect-ratio:9/16;margin:0 auto;
     box-shadow:0 0 70px 24px rgba(0,0,0,.6)}
   .hero__still{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%)}
@@ -450,8 +450,8 @@ body.locked .dock{transform:translate(-50%,160%);opacity:0}
 <main id="invite">
 
   <section class="hero">
-    <video class="hero__img door-vid" id="doorVid" src="assets/door-clean.mp4?v=8" poster="assets/door-start.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
-    <img class="hero__img hero__still" src="assets/door-end.jpg" alt="">
+    <video class="hero__img door-vid" id="doorVid" src="assets/door-web.mp4?v=9" poster="assets/door-start.jpg?v=9" muted playsinline preload="auto" aria-hidden="true"></video>
+    <img class="hero__img hero__still" src="assets/door-end.jpg?v=9" alt="">
     <div class="hero__names">
       <span class="hn-kick">دعوة حنّة</span>
       <h1 class="hn-couple">سلمى</h1>
@@ -670,11 +670,12 @@ var SHEET_URL = 'https://script.google.com/macros/s/AKfycbwHhhcjNIrsj1N86KDZoPeV
     cover.classList.add('is-open');
     creak();
     startMusic();
-    vid.addEventListener('ended', finish);
+    // عند انتهاء الفيديو نُظهر صورة آخر لقطة فوقه (مطابقة تماماً) حتى لا يسودّ الفيديو في بعض الجوالات
+    vid.addEventListener('ended', function(){ hero.classList.add('no-video'); finish(); });
     var pr=vid.play();
     if(pr && pr.catch) pr.catch(function(){ hero.classList.add('no-video'); finish(); });
     vid.addEventListener('error', function(){ hero.classList.add('no-video'); finish(); });
-    setTimeout(finish, 14000); // احتياط إذا تعطل الفيديو
+    setTimeout(finish, 10000); // احتياط إذا تعطل الفيديو
   }
   door.addEventListener('click', onKnock);
   // iOS ignores overflow:hidden on body: block finger/wheel scrolling while the door is closed
